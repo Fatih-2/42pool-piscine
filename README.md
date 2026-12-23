@@ -7,3 +7,5 @@
 2- I didn't spend much time testing the outputs either, so make sure to run your own tests and verify that the outputs are correct. If they're not, fix them and let me know which ones were wrong! :)
 
 3- Don't forget; no rushing or taking shortcuts (!) just hard work, understanding what the entire code does, and teaching it to others. Only then might you deserve to move on to the next project.
+
+4- You can send a mail if you stuck. (Gmail: fatihugurlum@gmail.com, Discord: dark_dezo_f)
