@@ -1,5 +1,9 @@
 # 42pool-piscine
 
+-
+This project contains the solutions for the first 7 C projects from the 42 school's piscine program
+-
+
 *I want to say a few things before start:*
 
 1- I didn't upload these while I was in the Pool. I upload them after finishing the Pool so I wrote them all from scratch. Meanwhile didn't really think much about norm rules and other stuff :D Just did it for fun :D. So copying these might cause you to fail.
