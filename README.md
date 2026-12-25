@@ -1,6 +1,5 @@
 # 42pool-piscine
 
--
 This project contains the solutions for the first 7 C projects from the 42 school's piscine program
 -
 
